@@ -4,6 +4,11 @@ Scripts que escribí en las prácticas de Administración de Sistemas Operativos
 
 Lo que me interesaba en estas prácticas no era solo que el script funcionara, sino que se pudiera dejar programado y olvidarse de él: que deje registro de lo que hace, que avise si algo falla y que no se ejecute con más permisos de los necesarios.
 
+## Entorno
+
+- Linux: Ubuntu Server 24.04 LTS en VirtualBox (`srv-lnx-cv`).
+- Windows: Windows Server 2022.
+
 **Contenido**
 - [Linux: copia de seguridad diaria con cron](#linux-copia-de-seguridad-diaria-con-cron)
 - [Windows Server: tareas programadas con PowerShell](#windows-server-tareas-programadas-con-powershell)
